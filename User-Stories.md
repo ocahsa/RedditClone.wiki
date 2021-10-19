@@ -32,6 +32,7 @@
 ## As an unauthenticated and unauthorized user:
   **I should be able to navigate to `READ` specific posts and their comments**
   - Clicking on a post's title should redirect me to the post's page, where I can read the description and view comments under the post
+  - I should be able to look at how many upvotes a post has, but I should not be able to cast my own votes until I log in
 
 ## As an authenticated _AND_ authorized user:
   **I should be able to `UPDATE` a post that belongs to me via a form:**
